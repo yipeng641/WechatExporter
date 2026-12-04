@@ -144,9 +144,5 @@ Wemory 可以作为本机 MCP 服务运行，让支持 MCP 的 AI 客户端读�
 
 - Windows 10 / 11 x64
 - 已在本机登录并产生数据的 Windows 微信客户端
+ 
 
-## 说明
-
-本仓库用于发布 Wemory 产品介绍、截图和安装包，不包含应用源代码。Wemory 不是微信官方产品，与腾讯或微信不存在隶属或合作关系。请仅处理你有权访问的数据，并遵守当地法律法规及相关服务条款。
-
-问题反馈请使用本仓库的 [Issues](https://github.com/ftyszyx/wemory-wechat-backup/issues)。
