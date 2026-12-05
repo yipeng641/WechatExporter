@@ -3,8 +3,8 @@
   <h1>Wemory</h1>
   <p>本地读取、浏览、备份与导出微信数据的 Windows 桌面工具</p>
   <p>
-    <a href="https://wemory.chituhub.com">产品官网</a> ·
-    <a href="https://wemory.chituhub.com">下载最新版</a> ·
+    <a href="https://wemory.chituhub.com/?ref=8YV8QV">产品官网</a> ·
+    <a href="https://wemory.chituhub.com/?ref=8YV8QV">下载最新版</a> ·
   </p>
 </div>
 
@@ -32,15 +32,16 @@ Wemory 会将微信会话按好友、群聊和企业会话分类，支持搜索�
 
 聊天记录支持文本、图片、视频、语音、表情、附件和折叠消息等常见类型。图片使用原图导出，未下载的视频也会显示封面，便于离线查看和归档
 
-<img width="1905" height="1341" alt="聊天记录导出效果" src="https://github.com/user-attachments/assets/33857ed9-b740-46a2-b1fe-ac1523488fda" />
+
+![聊天记录导出效果](assets/export_chat.png)
 
 ## 通讯录的导出
 
 ![Wemory 通讯录界面](assets/wemory-contacts.png)
 
 效果如下： 标签，群昵称，好友资料（手机号）都 有
- 
-<img width="2857" height="234" alt="联系人朋友资料" src="https://github.com/user-attachments/assets/3e5b095b-9756-4bb3-994e-a07ae64bfb4b" />
+
+![联系人导出效果](assets/export_contact.png)
 
 ## MCP 功能
 
@@ -79,7 +80,7 @@ Wemory 可以作为本机 MCP 服务运行，让支持 MCP 的 AI 客户端读�
 
 ## 下载与安装
 
-1. 前往 [Releases](https://wemory.chituhub.com) 下载
+1. 前往 [Releases](https://wemory.chituhub.com/?ref=8YV8QV) 下载
 2. 在 Windows 10 或 Windows 11 x64 上运行安装程序。
 3. 启动 Wemory，按照界面提示连接本机微信数据目录。
 
